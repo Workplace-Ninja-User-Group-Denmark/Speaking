@@ -1,4 +1,4 @@
-![WPNinjasDK logo](assets/wpninjasdk_logo_medium.jpg)
+![WPNinjasDK logo](assets/Workplace-Ninja-Denmark-Medium.png)
 
 # Workplace Ninjas User Group Denmark – Speaker Info
 
